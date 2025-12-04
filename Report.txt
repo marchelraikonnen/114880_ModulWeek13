@@ -1,0 +1,5 @@
+TotalRevenue=1800000.0
+SoldPerCategory:
+Merchandise:4
+Transactions:
+TIME=2025-12-03T11:20:14.410230100;1001x4@1800000.0;
